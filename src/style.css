@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* 這樣就會加載 base / components / utilities 等預設風格 */
+/*  */
+
+#app {
+  margin: 0 auto;
+}
+
+
